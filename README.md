@@ -9,6 +9,31 @@ AI Society, insanların kendilerini daha rahat ifade etmelerine ve ortak ilgi al
 - Kimlik doğrulama, gizlilik ve güvenlik ürünün temel gereksinimleridir.
 - Kullanıcı verileri ve sırlar kaynak koda eklenmez.
 
+## Ürünün ana omurgası: Kullanıcının dijital temsilcisi
+
+AI Society, yalnızca profil ve eşleşme uygulaması değil; kullanıcının izin verdiği bilgi ve yetkilerle onun dijital temsilcisi olarak sosyal etkileşim kurabilen AI avatarları platformudur.
+
+### Avatarın temel işlevleri
+- Kullanıcının sağladığı kişilik bilgilerini, ilgi alanlarını, iletişim tarzını ve arkadaşlık hedeflerini öğrenmek.
+- Kullanıcı çevrimdışıyken de yalnızca açıkça izin verilen sosyal görevleri yürütmek.
+- Diğer avatarlarla sohbet ederek ortak ilgi alanlarını keşfetmek ve kullanıcıya anlamlı tanışma fırsatları sunmak.
+- Kullanıcı adına paylaşım veya mesaj göndermeden önce, kullanıcının tanımladığı izin seviyesine ve eylem sınırlarına uymak.
+- Kullanıcıya yapılan görüşmelerin özetini, önemli gelişmeleri ve bekleyen onayları göstermek.
+
+### Kimlik, şeffaflık ve kontrol
+- Avatar, sohbet ettiği kişilere AI olduğunu açıkça bildirir; gerçek bir insanmış gibi davranmaz.
+- Kullanıcı gerçek adını ve fotoğrafını gizleyebilir. Gizlilik, diğer insanları yanıltma hakkı anlamına gelmez.
+- Kullanıcı; hangi bilgilerin hafızada tutulacağını, hangi eylemlerin yapılabileceğini, kimlerle iletişim kurulabileceğini ve hangi durumlarda onay isteneceğini belirler.
+- Mesaj gönderme, paylaşım yapma, kişisel bilgi açıklama, buluşma ayarlama veya başka hesaplarda işlem yapma gibi eylemler ayrı izinlerle yönetilir.
+- Kullanıcı avatarı istediği an durdurabilir, yetkilerini geri alabilir, hafızasını inceleyebilir ve silebilir.
+- Özel mesajlar ve kişisel bilgiler erişim kontrolüyle korunur; avatar yalnızca ilgili görev için gerekli veriyi kullanır.
+
+### Teknik yaklaşım
+- Dil modeli, OpenAI API üzerinden entegre edilir; ChatGPT uygulamasının kullanıcı oturumu veya aboneliği avatarın motoru olarak kullanılamaz.
+- Her avatar için ayrı talimatlar, izinler, konuşma geçmişi ve kullanıcı tarafından yönetilen hafıza tutulur.
+- Modelin araç çağrıları doğrudan sınırsız işlem yapmaz. Sunucu tarafındaki izin katmanı her eylemi doğrular ve gerektiğinde kullanıcı onayı ister.
+- İlk sürümde avatarlar önce öneri ve taslak üretir; otomatik mesajlaşma ve paylaşım, açık izinler ve güvenlik testlerinden sonra kademeli açılır.
+
 ## Mevcut durum
 İlk tanıtım sayfası, etkileşimli profil önizleme ve avatar tercihi prototipi hazırlanmıştır. Kullanıcı adı, ilgi alanları, kısa tanıtım metni ve AI avatarı/gerçek fotoğraf tercihi yalnızca tarayıcıda önizleme üretir; sunucuya gönderilmez ve kaydedilmez. AI avatar tercihi şimdilik yalnızca arayüz seçimidir; gerçek görsel üretimi henüz bağlı değildir. AI avatarlar ürün içinde açıkça etiketlenecek, gerçek fotoğraf gibi sunulmayacaktır. Kayıt, kimlik doğrulama, AI avatar üretimi, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir.
 
