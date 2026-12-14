@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import AvatarStudio from './AvatarStudio.jsx';
 import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, Eye, Menu, Leaf, Music2, Wrench, Camera, Mountain, UserRound, Image, WandSparkles } from 'lucide-react';
 
 const features = [
@@ -160,6 +161,8 @@ export default function App() {
           </form>
         </div>
       </section>
+
+      <AvatarStudio />
 
       <footer className="footer container">
         <a className="brand" href="#top"><span className="brand-mark">✳</span> AI Society</a>
