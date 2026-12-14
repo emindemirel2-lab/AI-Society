@@ -1,33 +1,37 @@
 import { useState } from 'react';
-import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, MessageCircle, Eye, Menu } from 'lucide-react';
+import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, Eye, Menu, Leaf, Music2, Wrench, Camera, Mountain, UserRound } from 'lucide-react';
 
 const features = [
-  {
-    icon: Heart,
-    title: 'Olduğun gibi görün',
-    text: 'Kendini anlatmak için kusursuz cümlelere ihtiyacın yok. Seni sen yapan yönlerinle tanın.'
-  },
-  {
-    icon: Sparkles,
-    title: 'AI avatarın, senin kontrolünde',
-    text: 'Avatarın yapay zekâ ile oluşturulabilir; ama AI olduğu açıkça belirtilir. Kimliğin hakkında asla gerçek dışı iddialar üretmeyiz.'
-  },
-  {
-    icon: ShieldCheck,
-    title: 'Güven, baştan başlar',
-    text: 'Gerçek kişi doğrulaması, gizlilik ve güvenli iletişim ürünün temel parçaları olacak.'
-  }
+  { icon: Heart, title: 'Olduğun gibi görün', text: 'Kendini anlatmak için kusursuz cümlelere ihtiyacın yok. Seni sen yapan yönlerinle tanın.' },
+  { icon: Sparkles, title: 'AI avatarın, senin kontrolünde', text: 'Avatarın yapay zekâ ile oluşturulabilir; ama AI olduğu açıkça belirtilir. Kimliğin hakkında asla gerçek dışı iddialar üretmeyiz.' },
+  { icon: ShieldCheck, title: 'Güven, baştan başlar', text: 'Gerçek kişi doğrulaması, gizlilik ve güvenli iletişim ürünün temel parçaları olacak.' }
+];
+
+const interests = [
+  { label: 'Doğa', icon: Leaf },
+  { label: 'Müzik', icon: Music2 },
+  { label: 'Üretmek', icon: Wrench },
+  { label: 'Fotoğraf', icon: Camera },
+  { label: 'Kamp', icon: Mountain }
 ];
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [email, setEmail] = useState('');
-  const [notice, setNotice] = useState('');
+  const [displayName, setDisplayName] = useState('');
+  const [about, setAbout] = useState('');
+  const [selectedInterests, setSelectedInterests] = useState(['Doğa', 'Üretmek']);
+  const [previewReady, setPreviewReady] = useState(false);
 
-  function joinWaitlist(event) {
+  function toggleInterest(label) {
+    setSelectedInterests(current => current.includes(label)
+      ? current.filter(item => item !== label)
+      : [...current, label]);
+    setPreviewReady(false);
+  }
+
+  function createPreview(event) {
     event.preventDefault();
-    if (!email.trim()) return;
-    setNotice('Teşekkürler! Bekleme listesi kaydı için sonraki aşamada güvenli kayıt altyapısını bağlayacağız.');
+    setPreviewReady(true);
   }
 
   return (
@@ -36,13 +40,13 @@ export default function App() {
         <a className="brand" href="#top" aria-label="AI Society ana sayfa">
           <span className="brand-mark">✳</span> AI Society
         </a>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menüyü aç">
+        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menüyü aç" aria-expanded={menuOpen}>
           <Menu size={22} />
         </button>
         <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
-          <a href="#fikir">Fikir</a>
-          <a href="#guven">Güven</a>
-          <a href="#katil" className="nav-cta">Gelişmeleri takip et <ArrowRight size={16} /></a>
+          <a href="#fikir" onClick={() => setMenuOpen(false)}>Fikir</a>
+          <a href="#guven" onClick={() => setMenuOpen(false)}>Güven</a>
+          <a href="#profil" className="nav-cta" onClick={() => setMenuOpen(false)}>Profilini dene <ArrowRight size={16} /></a>
         </div>
       </nav>
 
@@ -52,10 +56,10 @@ export default function App() {
           <h1>Kalabalıkta kaybolma.<br /><span>Kendin gibi</span> bağ kur.</h1>
           <p className="hero-lead">Herkes kendini kolayca ifade edemeyebilir. AI Society, kendini anlatmanı kolaylaştırmak ve ortak ilgi alanlarına sahip gerçek insanlarla tanışmanı sağlamak için tasarlanıyor.</p>
           <div className="hero-actions">
-            <a className="button primary" href="#fikir">Fikri keşfet <ArrowRight size={18} /></a>
+            <a className="button primary" href="#profil">Profilini oluşturmayı dene <ArrowRight size={18} /></a>
             <a className="text-link" href="#guven"><ShieldCheck size={17} /> Güven yaklaşımımız</a>
           </div>
-          <p className="microcopy">Henüz geliştirme aşamasındayız. Bu sayfa ürünün ilk tanıtım taslağıdır.</p>
+          <p className="microcopy">İlk prototip aşamasındayız. Buradaki bilgiler sunucuya gönderilmez ve kaydedilmez.</p>
         </div>
         <div className="hero-art" aria-label="AI Society topluluk konsept görseli">
           <div className="orbit orbit-one" />
@@ -98,25 +102,43 @@ export default function App() {
         <div>
           <span className="eyebrow">EN ÖNEMLİ İLKE</span>
           <h2>Yapay olanı gerçekmiş gibi göstermeyeceğiz.</h2>
-          <p>AI avatarı kullanan kişi bunu açıkça belirtecek. Avatar, kişinin kendini ifade etmesine yardımcı olacak; başka bir insanı taklit etmek veya sahte kimlik yaratmak için kullanılmayacak.</p>
+          <p>AI avatarı kullanan kişi bunu açıkça belirtecek. Avatar, kişinin kendini ifade etmesine yardımcı olacak; başka bir insanı taklit etmek veya sahte kimlik yaratmak için kullanılmayacak. Gerçek kişi ile yapay zekâ avatarı her zaman ayırt edilebilir olacak.</p>
         </div>
       </section>
 
-      <section className="join-section" id="katil">
-        <div className="container join-inner">
-          <div>
-            <span className="eyebrow">İLK ADIM</span>
-            <h2>Bu topluluğu birlikte şekillendirelim.</h2>
-            <p>Ürün henüz yayında değil. Kayıt ve e-posta gönderimi altyapısı kurulmadı.</p>
+      <section className="profile-builder" id="profil">
+        <div className="container builder-layout">
+          <div className="builder-intro">
+            <span className="eyebrow">İLK ETKİLEŞİMLİ PROTOTİP</span>
+            <h2>Kendini birkaç kelimeyle anlat.</h2>
+            <p>Uzun uzun yazmak zorunda değilsin. Önce ilgi alanlarını seç, istersen kendinden biraz bahset. AI Society'nin profil deneyimini böyle şekillendireceğiz.</p>
+            <div className="privacy-note"><ShieldCheck size={18} /><span>Bu deneme yalnızca bu ekranda çalışır. Bilgilerin kaydedilmez, gönderilmez.</span></div>
           </div>
-          <form className="join-form" onSubmit={joinWaitlist}>
-            <label htmlFor="email">E-posta adresin</label>
-            <div className="input-row">
-              <input id="email" type="email" placeholder="ornek@eposta.com" value={email} onChange={e => setEmail(e.target.value)} required />
-              <button type="submit" aria-label="Bekleme listesi hakkında bilgi al"><ArrowRight /></button>
+          <form className="builder-form" onSubmit={createPreview}>
+            <label htmlFor="displayName">Sana nasıl hitap edelim?</label>
+            <input id="displayName" value={displayName} onChange={e => { setDisplayName(e.target.value); setPreviewReady(false); }} placeholder="Bir isim veya takma ad" maxLength={32} />
+            <span className="field-label">Neler ilgini çekiyor?</span>
+            <div className="interest-options">
+              {interests.map(({ label, icon: Icon }) => (
+                <button type="button" key={label} className={`interest-chip ${selectedInterests.includes(label) ? 'selected' : ''}`} onClick={() => toggleInterest(label)} aria-pressed={selectedInterests.includes(label)}>
+                  <Icon size={16} /> {label}
+                </button>
+              ))}
             </div>
-            <small>Bu demo form şu anda e-posta kaydetmez veya göndermez.</small>
-            {notice && <p className="notice" role="status">{notice}</p>}
+            <label htmlFor="about">Kendinden bahsetmek ister misin? <span className="optional">(İsteğe bağlı)</span></label>
+            <textarea id="about" rows="3" value={about} onChange={e => { setAbout(e.target.value); setPreviewReady(false); }} maxLength={180} placeholder="Örneğin: Doğada vakit geçirmeyi, yeni şeyler üretmeyi severim..." />
+            <div className="form-bottom"><small>{about.length}/180</small><button className="button primary" type="submit"><UserRound size={17} /> Profil önizlemesini oluştur</button></div>
+            {previewReady && (
+              <div className="profile-preview" role="status">
+                <div className="preview-avatar"><UserRound size={25} /></div>
+                <div className="preview-content">
+                  <span className="preview-label">SENİN TASLAK PROFİLİN</span>
+                  <h3>{displayName.trim() || 'Yeni bir yüz'}</h3>
+                  <p>{about.trim() || 'Henüz kendinden bahsetmedin. Bu da sorun değil.'}</p>
+                  <div className="tag-row">{selectedInterests.length ? selectedInterests.map(item => <span key={item}>{item}</span>) : <span>İlgi alanı seçilmedi</span>}</div>
+                </div>
+              </div>
+            )}
           </form>
         </div>
       </section>
@@ -124,7 +146,7 @@ export default function App() {
       <footer className="footer container">
         <a className="brand" href="#top"><span className="brand-mark">✳</span> AI Society</a>
         <span>İnsanlar arasında gerçek bağlar kurmak için.</span>
-        <span>© 2026 AI Society · Geliştirme aşamasında</span>
+        <span>© 2026 AI Society · Prototip</span>
       </footer>
     </main>
   );
