@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import AvatarStudio from './AvatarStudio.jsx';
+import AuthPanel from './AuthPanel.jsx';
 import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, Eye, Menu, Leaf, Music2, Wrench, Camera, Mountain, UserRound, Image, WandSparkles } from 'lucide-react';
 
 const features = [
@@ -47,6 +48,7 @@ export default function App() {
         </button>
         <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
           <a href="#fikir" onClick={() => setMenuOpen(false)}>Fikir</a>
+          <a href="#uyelik" className="nav-cta" onClick={() => setMenuOpen(false)}>Üye ol / Giriş</a>
           <a href="#guven" onClick={() => setMenuOpen(false)}>Güven</a>
           <a href="#profil" className="nav-cta" onClick={() => setMenuOpen(false)}>Profilini dene <ArrowRight size={16} /></a>
         </div>
@@ -161,6 +163,8 @@ export default function App() {
           </form>
         </div>
       </section>
+
+      <AuthPanel />
 
       <AvatarStudio />
 
