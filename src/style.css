@@ -151,3 +151,23 @@ h1 span,.section-heading h2 span{color:#b9a4ff}
 .chat-bubble.reply{margin-top:14px;margin-left:auto;background:#242238}
 .studio-footnote{font-size:10px;color:#858898;margin:13px 0 0}
 @media(max-width:760px){.avatar-studio{padding:70px 0}.studio-grid{grid-template-columns:1fr}.studio-chat{grid-column:auto}.studio-panel{padding:19px}}
+
+
+/* Membership and authentication */
+.auth-section{background:#171a25;padding:90px 0}
+.auth-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}
+.auth-intro h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:16px 0}
+.auth-intro p{color:#aeb0bf;font-size:14px;line-height:1.8}
+.auth-card{padding:28px;background:#1c202d;border:1px solid #ffffff18;border-radius:16px}
+.auth-tabs{display:flex;gap:8px;margin-bottom:22px}
+.auth-tabs button{flex:1;border:1px solid #ffffff20;background:#151925;color:#c6c4d0;border-radius:9px;padding:11px;cursor:pointer}
+.auth-tabs button.active{background:#b9a4ff;color:#171321;border-color:#b9a4ff;font-weight:700}
+.auth-card label{display:block;color:#e7e3f2;font-size:12px;font-weight:700;margin:14px 0 8px}
+.auth-card input{width:100%;padding:13px 14px;background:#111521;border:1px solid #ffffff20;border-radius:9px;color:#f4f3f8;font:inherit;font-size:13px}
+.auth-submit{width:100%;margin-top:20px;border:0;justify-content:center;cursor:pointer}
+.auth-message{margin-top:16px;padding:12px;border-radius:9px;background:#b9a4ff12;color:#d8d1ff;font-size:12px;line-height:1.6}
+.auth-message.error{background:#ff7b7b14;color:#ffb5b5}
+.auth-account{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.auth-account button,.auth-reset{border:1px solid #ffffff30;border-radius:8px;padding:9px 12px;background:transparent;color:#f4f3f8;cursor:pointer}
+.auth-small{display:block;color:#9295a6;font-size:10px;line-height:1.6;margin-top:12px}
+@media(max-width:760px){.auth-section{padding:70px 0}.auth-layout{grid-template-columns:1fr;gap:25px}.auth-card{padding:20px}}
