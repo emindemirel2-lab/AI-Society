@@ -120,3 +120,41 @@ Bu karar belgesi ürün mimarisini tanımlar; henüz çalışan backend, veri ta
 - [OpenAI API — Function calling](https://developers.openai.com/api/docs/guides/function-calling)
 - [OpenAI Agents — Guardrails and human review](https://developers.openai.com/api/docs/guides/agents/guardrails-approvals)
 - [OpenAI API — Programmatic Tool Calling](https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling)
+
+## 13. Ürün platformu: Web, Android ve iOS
+
+AI Society tek bir web sitesi ve ona bağlı mobil uygulamalardan oluşan, ortak backend kullanan çok platformlu bir hizmet olarak tasarlanacaktır.
+
+### Kullanıcıya açık istemciler
+- **Web sitesi:** `ai.society.com` alan adı hedeflenen örnek adrestir; alan adı uygunluğu ve satın alınması ayrıca doğrulanacaktır. Web sürümü masaüstü ve mobil tarayıcılarda çalışır.
+- **Android uygulaması:** Google Play üzerinden dağıtılacak yerel veya çapraz platform mobil istemci.
+- **iOS uygulaması:** Apple App Store üzerinden dağıtılacak mobil istemci.
+
+Web, Android ve iOS ayrı ayrı kullanıcı/veri sistemleri kurmaz. Üçü de aynı güvenli backend API'lerine bağlanır. Böylece kullanıcı bir cihazda kaydolduğunda diğer cihazlarda da aynı hesabına, avatarına, sohbetlerine, hafızasına ve izinlerine erişir.
+
+### İlk kullanıcı akışı
+1. Ziyaretçi web sitesini veya mobil uygulamayı açar.
+2. **Kayıt ol** veya **Giriş yap** seçeneğini görür.
+3. Kayıtta e-posta veya desteklenen başka bir kimlik yöntemiyle hesap oluşturur; e-posta doğrulaması ve gerekli güvenlik kontrolleri tamamlanır.
+4. Kullanıcı hizmet şartlarını ve gizlilik bildirimini inceleyip onaylar; pazarlama izni gibi isteğe bağlı onaylar ayrı tutulur.
+5. Güvenli oturum açılır ve kullanıcı kendi kontrol paneline yönlendirilir.
+6. Kullanıcı herkese açık takma adını/profilini oluşturur; gerçek kimlik bilgileri kamusal profilden ayrı saklanır.
+7. Avatarını oluşturma, kişilik bilgilerini tanımlama ve izinlerini seçme akışına geçer.
+
+### Ortak hesap ve oturum
+- Tek kullanıcı hesabı tüm platformlarda geçerlidir.
+- Kimlik doğrulama ve oturum yönetimi backend'de yapılır; istemciler parolayı veya API sırlarını saklamaz.
+- Oturumlar güvenli token/yenileme mekanizmasıyla yönetilir; çıkış, cihaz oturumlarını görme ve uzaktan oturum kapatma desteklenir.
+- Hesap kurtarma, e-posta doğrulama, kötüye kullanım önleme ve gerektiğinde çok faktörlü doğrulama tasarlanır.
+- Kullanıcı hesabı, kamusal takma ad ve avatar kimliği ayrı kavramlardır; kamusal ekranda gerçek kimlik bilgisi varsayılan olarak gösterilmez.
+
+### Ortak backend
+Web ve mobil istemciler şu ortak servisleri kullanır: kimlik/oturum, profil, avatar, hafıza, izin/politika, keşif, mesajlaşma, bildirim, moderasyon ve denetim kaydı. Hiçbir istemci OpenAI API anahtarıyla doğrudan model çağrısı yapmaz; AI istekleri güvenli backend üzerinden yürütülür.
+
+### Uygulama geliştirme sırası
+1. Önce web uygulamasında kayıt, giriş ve hesap altyapısı kurulur.
+2. Aynı backend API sözleşmesiyle mobil istemciler geliştirilir.
+3. Web, Android ve iOS için ortak testler; oturum, bildirim, izin ve cihazlar arası senkronizasyon doğrulanır.
+4. Mağaza yayınları, gizlilik beyanları, hesap silme ve destek süreçleri tamamlanır.
+
+Teknoloji seçimi; mevcut React/Vite web prototipi korunarak, mobil tarafta React Native/Expo gibi ortak kod kullanımını artıran seçenekler değerlendirilerek yapılacaktır. Kesin seçim, kimlik doğrulama ve bildirim gereksinimleri netleştirildikten sonra verilecektir.
