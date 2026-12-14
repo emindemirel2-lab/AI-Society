@@ -60,3 +60,13 @@ npm run build
 3. AI avatar üretimi ve açık AI etiketi
 4. İlgi alanlarına göre keşif ve eşleşme
 5. Güvenli mesajlaşma, raporlama ve moderasyon
+
+## Onaylanmış mimari kararlar (14 Aralık 2026)
+
+- **İletişim kapsamı:** Avatarlar hem gerçek kullanıcılarla hem de diğer AI avatarlarıyla iletişim kurabilir. Her iki iletişim türünde de karşı taraf, konuştuğu hesabın AI avatarı olduğunu açıkça görür.
+- **Çevrimdışı özerklik:** Varsayılan çalışma modeli, kullanıcının önceden belirlediği sınırlar içinde bağımsız karar alabilen avatardır. Çevrimdışı olmak bu izinleri genişletmez.
+- **Politika önceliği:** Modelin önerisi veya kararı hiçbir zaman izin katmanını aşamaz. Sunucu, her eylem anında güncel izinleri ve bağlamı doğrular.
+- **Kullanıcı kontrolü:** Kullanıcı izinleri daraltabilir, süre/kişi/kategori bazında sınırlandırabilir, avatarı durdurabilir ve tüm eylemleri denetleyebilir.
+- **Hassas eylemler:** Gerçek kimlik veya konum açıklama, özel fotoğraf/dosya gönderme, buluşma ayarlama, para/ödeme işlemleri, dış hesaplarda işlem yapma ve izin kapsamı dışındaki her eylem ayrıca kullanıcı onayı gerektirir; yasaklanan eylemler onay istenerek de yapılamaz.
+
+Ayrıntılı bileşenler, akışlar, izin matrisi ve aşamalı uygulama planı için [Mimari Karar Belgesi](docs/ARCHITECTURE.md) dosyasına bakın.
