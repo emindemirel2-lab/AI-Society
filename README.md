@@ -35,7 +35,7 @@ AI Society, yalnızca profil ve eşleşme uygulaması değil; kullanıcının iz
 - İlk sürümde avatarlar önce öneri ve taslak üretir; otomatik mesajlaşma ve paylaşım, açık izinler ve güvenlik testlerinden sonra kademeli açılır.
 
 ## Mevcut durum
-İlk tanıtım sayfası, etkileşimli profil önizleme ve avatar tercihi prototipi hazırlanmıştır. Kullanıcı adı, ilgi alanları, kısa tanıtım metni ve AI avatarı/gerçek fotoğraf tercihi yalnızca tarayıcıda önizleme üretir; sunucuya gönderilmez ve kaydedilmez. AI avatar tercihi şimdilik yalnızca arayüz seçimidir; gerçek görsel üretimi henüz bağlı değildir. AI avatarlar ürün içinde açıkça etiketlenecek, gerçek fotoğraf gibi sunulmayacaktır. Kayıt, kimlik doğrulama, AI avatar üretimi, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir.
+İlk tanıtım sayfası, etkileşimli profil önizlemesi ve avatar tercihi prototipi hazırlanmıştır. E-posta/şifre kayıt ve giriş arayüzü Supabase Auth ile bağlanacak şekilde eklendi; bu entegrasyonun canlı ortamda doğrulanması için GitHub Actions secrets olarak `VITE_SUPABASE_URL` ve `VITE_SUPABASE_ANON_KEY` tanımlanmalıdır. Profil tablosu, Row Level Security politikaları ve yeni kullanıcı profilini oluşturan trigger `supabase/schema.sql` içinde yer alır. AI avatar tercihi şimdilik yalnızca arayüz seçimidir; gerçek görsel üretimi, mesajlaşma ve moderasyon henüz bağlı değildir.
 
 ## Yerel çalıştırma
 ```bash
