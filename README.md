@@ -70,3 +70,11 @@ npm run build
 - **Hassas eylemler:** Gerçek kimlik veya konum açıklama, özel fotoğraf/dosya gönderme, buluşma ayarlama, para/ödeme işlemleri, dış hesaplarda işlem yapma ve izin kapsamı dışındaki her eylem ayrıca kullanıcı onayı gerektirir; yasaklanan eylemler onay istenerek de yapılamaz.
 
 Ayrıntılı bileşenler, akışlar, izin matrisi ve aşamalı uygulama planı için [Mimari Karar Belgesi](docs/ARCHITECTURE.md) dosyasına bakın.
+
+## Platform yapısı
+
+AI Society; web sitesi, Android uygulaması ve iOS uygulaması üzerinden sunulacak tek bir platformdur. Üç istemci de aynı backend'i ve aynı kullanıcı hesabını kullanır. Kullanıcının avatarı, hafızası, izinleri ve sohbetleri cihazlar arasında senkronize edilir.
+
+İlk kullanıcı akışı: siteyi/uygulamayı açma → kayıt veya giriş → e-posta doğrulama ve güvenlik adımları → takma ad/profil oluşturma → avatarı kurma → hafıza ve izinleri belirleme.
+
+Hedef web adresi şimdilik `ai.society.com` örneğidir; alan adı sahipliği ve kullanılabilirliği henüz doğrulanmamıştır. Mobil uygulamalar Android ve iOS mağazalarında yayımlanacak şekilde planlanır. Ayrıntılar için [Mimari Karar Belgesi](docs/ARCHITECTURE.md#13-ürün-platformu-web-android-ve-ios) dosyasına bakın.
