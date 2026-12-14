@@ -10,7 +10,7 @@ AI Society, insanların kendilerini daha rahat ifade etmelerine ve ortak ilgi al
 - Kullanıcı verileri ve sırlar kaynak koda eklenmez.
 
 ## Mevcut durum
-İlk arayüz taslağı hazırlanmıştır. Kayıt, kimlik doğrulama, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir. Bekleme listesi formu yalnızca arayüz demosudur; veri kaydetmez veya e-posta göndermez.
+İlk tanıtım sayfası ve etkileşimli profil önizleme prototipi hazırlanmıştır. Kullanıcı adı, ilgi alanları ve kısa tanıtım metni yalnızca tarayıcıda önizleme üretir; sunucuya gönderilmez ve kaydedilmez. Kayıt, kimlik doğrulama, AI avatar üretimi, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir.
 
 ## Yerel çalıştırma
 ```bash
