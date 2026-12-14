@@ -10,7 +10,7 @@ AI Society, insanların kendilerini daha rahat ifade etmelerine ve ortak ilgi al
 - Kullanıcı verileri ve sırlar kaynak koda eklenmez.
 
 ## Mevcut durum
-İlk tanıtım sayfası ve etkileşimli profil önizleme prototipi hazırlanmıştır. Kullanıcı adı, ilgi alanları ve kısa tanıtım metni yalnızca tarayıcıda önizleme üretir; sunucuya gönderilmez ve kaydedilmez. Kayıt, kimlik doğrulama, AI avatar üretimi, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir.
+İlk tanıtım sayfası, etkileşimli profil önizleme ve avatar tercihi prototipi hazırlanmıştır. Kullanıcı adı, ilgi alanları, kısa tanıtım metni ve AI avatarı/gerçek fotoğraf tercihi yalnızca tarayıcıda önizleme üretir; sunucuya gönderilmez ve kaydedilmez. AI avatar tercihi şimdilik yalnızca arayüz seçimidir; gerçek görsel üretimi henüz bağlı değildir. AI avatarlar ürün içinde açıkça etiketlenecek, gerçek fotoğraf gibi sunulmayacaktır. Kayıt, kimlik doğrulama, AI avatar üretimi, mesajlaşma, veri tabanı ve moderasyon henüz bağlı değildir.
 
 ## Yerel çalıştırma
 ```bash
