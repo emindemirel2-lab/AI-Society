@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, Eye, Menu, Leaf, Music2, Wrench, Camera, Mountain, UserRound } from 'lucide-react';
+import { ArrowRight, Heart, ShieldCheck, Sparkles, Users, Eye, Menu, Leaf, Music2, Wrench, Camera, Mountain, UserRound, Image, WandSparkles } from 'lucide-react';
 
 const features = [
   { icon: Heart, title: 'Olduğun gibi görün', text: 'Kendini anlatmak için kusursuz cümlelere ihtiyacın yok. Seni sen yapan yönlerinle tanın.' },
@@ -20,6 +20,7 @@ export default function App() {
   const [displayName, setDisplayName] = useState('');
   const [about, setAbout] = useState('');
   const [selectedInterests, setSelectedInterests] = useState(['Doğa', 'Üretmek']);
+  const [avatarMode, setAvatarMode] = useState('ai');
   const [previewReady, setPreviewReady] = useState(false);
 
   function toggleInterest(label) {
@@ -125,6 +126,22 @@ export default function App() {
                 </button>
               ))}
             </div>
+            <span className="field-label">Profilinde nasıl görünmek istersin?</span>
+            <div className="avatar-choice">
+              <button type="button" className={`avatar-choice-card ${avatarMode === 'ai' ? 'selected' : ''}`} onClick={() => { setAvatarMode('ai'); setPreviewReady(false); }} aria-pressed={avatarMode === 'ai'}>
+                <span className="choice-icon"><WandSparkles size={20} /></span>
+                <strong>AI avatar</strong>
+                <small>Yapay zekâ ile oluşturulacak; AI olduğu açıkça etiketlenecek.</small>
+                <span className="choice-check">{avatarMode === 'ai' ? 'Seçildi' : 'Seç'}</span>
+              </button>
+              <button type="button" className={`avatar-choice-card ${avatarMode === 'photo' ? 'selected' : ''}`} onClick={() => { setAvatarMode('photo'); setPreviewReady(false); }} aria-pressed={avatarMode === 'photo'}>
+                <span className="choice-icon"><Image size={20} /></span>
+                <strong>Kendi fotoğrafım</strong>
+                <small>Gerçek fotoğrafını daha sonra güvenli şekilde ekleyebilirsin.</small>
+                <span className="choice-check">{avatarMode === 'photo' ? 'Seçildi' : 'Seç'}</span>
+              </button>
+            </div>
+            <div className="honesty-note"><ShieldCheck size={16} /> Kimse başka biriymiş gibi gösterilmeyecek. AI avatarlar gerçek fotoğraf olarak sunulmayacak.</div>
             <label htmlFor="about">Kendinden bahsetmek ister misin? <span className="optional">(İsteğe bağlı)</span></label>
             <textarea id="about" rows="3" value={about} onChange={e => { setAbout(e.target.value); setPreviewReady(false); }} maxLength={180} placeholder="Örneğin: Doğada vakit geçirmeyi, yeni şeyler üretmeyi severim..." />
             <div className="form-bottom"><small>{about.length}/180</small><button className="button primary" type="submit"><UserRound size={17} /> Profil önizlemesini oluştur</button></div>
@@ -134,6 +151,7 @@ export default function App() {
                 <div className="preview-content">
                   <span className="preview-label">SENİN TASLAK PROFİLİN</span>
                   <h3>{displayName.trim() || 'Yeni bir yüz'}</h3>
+                  <span className={`avatar-disclosure ${avatarMode === 'ai' ? 'ai' : 'photo'}`}>{avatarMode === 'ai' ? '✦ AI ile oluşturulacak avatar' : '● Gerçek fotoğraf seçeneği'}</span>
                   <p>{about.trim() || 'Henüz kendinden bahsetmedin. Bu da sorun değil.'}</p>
                   <div className="tag-row">{selectedInterests.length ? selectedInterests.map(item => <span key={item}>{item}</span>) : <span>İlgi alanı seçilmedi</span>}</div>
                 </div>
