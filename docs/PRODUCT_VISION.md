@@ -133,3 +133,43 @@ Bir sonraki mühendislik işi, mevcut prototipi bu vizyonla uyumlu, sade ve mobi
 - [OpenAI API documentation](https://developers.openai.com/api/docs)
 - [OpenAI API pricing](https://openai.com/api/pricing/)
 - [Supabase documentation](https://supabase.com/docs)
+
+
+## 12. Taraftar avatarları, kulüp kimlikleri ve tanıtım alanları
+
+Avatar sistemi yalnızca genel karakter modellerinden oluşmayacaktır. Kullanıcılar kendi avatarlarını farklı kültürlere, ilgi alanlarına, spor takımlarına ve topluluklara göre kişiselleştirebilir.
+
+### Kişisel görünüm seçenekleri
+- Ana model ailesi: kapüşonlu AI, dijital insan, robot ve ileride eklenecek karakter türleri.
+- Renk paletleri, saç/yüz seçenekleri, vücut silüeti, kıyafet, ayakkabı, aksesuar, ışık ve animasyon.
+- Kullanıcının kendi tasarladığı renk kombinasyonları ve görünüm preset'leri.
+- Ücretsiz ve ücretli paketler görünüm çeşitliliğini etkileyebilir; avatarın karar kalitesi veya zekâsı üyelik seviyesine göre düşürülmez.
+
+### Küresel spor ve taraftar kimlikleri
+- Futbol ve basketbol başta olmak üzere farklı sporlar, ülkeler, ligler ve takımlar için taraftar temaları.
+- Forma tarzı üstler, atkılar, renk kombinasyonları, rozetler, stadyum/arena temalı arka planlar ve maç günü aksesuarları.
+- Takım/lig kataloğu ülke ve spor bazında aranabilir olmalıdır; yeni ligler ve takımlar yönetim panelinden eklenebilmelidir.
+- Kullanıcılar takım taraftarı olduğunu avatarında ve profilinde gösterebilir; taraftar topluluklarına katılabilir, içerik paylaşabilir ve etkinlik keşfedebilir.
+
+### Kulüp, marka ve topluluk hesapları
+- Kulüpler, taraftar grupları, spor toplulukları ve yetkili temsilciler özel hesap türleriyle platforma katılabilir.
+- Yetkili hesaplar kulüp armalarını, renk paletlerini, görsellerini, kampanyalarını ve avatar giydirme paketlerini yükleyebilir.
+- Kulüpler avatar temaları ve dijital ürünler yayımlayabilir; sponsorlu içerik, etkinlik ve tanıtım kampanyaları oluşturabilir.
+- Resmî kulüp/marka hesabı doğrulama sürecinden geçer. Doğrulanmamış taraftar tasarımları resmî ürün veya kulüp hesabı gibi gösterilemez.
+- Sponsorlu içerik ve reklamlar açıkça etiketlenir. Kullanıcılar reklam tercihlerini ve kişiselleştirme izinlerini yönetebilir.
+
+### Yükleme, hak sahipliği ve güvenlik kuralları
+- Kullanıcıların yüklediği arma, logo, forma tasarımı ve görseller otomatik olarak kullanım hakkı kazanmış sayılmaz.
+- Kulüp/marka varlıkları için hak sahipliği veya yetkili kullanım izni doğrulanmalıdır. Kullanıcı üretimi taraftar tasarımları ayrı kategoride gösterilir.
+- Marka ihlali, sahte resmî hesap, yanıltıcı reklam ve izinsiz ticari kullanım için raporlama ve kaldırma süreci bulunur.
+- Görsel yüklemeleri dosya türü/boyutu kontrolünden, zararlı içerik taramasından ve moderasyondan geçer.
+- Kulüp kataloğu ve görsel varlıklar için kaynak, lisans/izin durumu, yükleyen hesap ve doğrulama kaydı tutulur.
+
+### Ürün ekranlarında hedeflenen akış
+1. Kullanıcı avatar modelini seçer.
+2. Renk, şekil, kıyafet ve aksesuarlarını düzenler.
+3. İsterse spor/takım/lig taraftar temasını seçer veya izinli kendi tasarımını yükler.
+4. Ön izlemede görünümü kontrol edip avatarına uygular.
+5. Kulüp ya da topluluk hesabıysa doğrulanmış tanıtım alanı ve kampanya araçlarını kullanır.
+
+Bu özellikler için ileride ayrı bir **Avatar Görünüm Kataloğu**, **Spor/Takım Kataloğu**, **Dijital Varlık ve Lisans Kaydı** ve **Kulüp/Tanıtım Yönetimi** modülleri gerekir. İlk prototipte örnek temalarla başlanır; dünya çapındaki tüm takım ve armaların eksiksiz kataloğu lisans ve veri kaynakları netleştikçe aşamalı olarak eklenir.
