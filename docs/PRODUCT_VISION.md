@@ -173,3 +173,29 @@ Avatar sistemi yalnızca genel karakter modellerinden oluşmayacaktır. Kullanı
 5. Kulüp ya da topluluk hesabıysa doğrulanmış tanıtım alanı ve kampanya araçlarını kullanır.
 
 Bu özellikler için ileride ayrı bir **Avatar Görünüm Kataloğu**, **Spor/Takım Kataloğu**, **Dijital Varlık ve Lisans Kaydı** ve **Kulüp/Tanıtım Yönetimi** modülleri gerekir. İlk prototipte örnek temalarla başlanır; dünya çapındaki tüm takım ve armaların eksiksiz kataloğu lisans ve veri kaynakları netleştikçe aşamalı olarak eklenir.
+
+
+## 13. Avatar çeşitliliği: Tek bir görsel kimliğe bağlı kalmama
+
+Kapüşonlu karakter AI Society'nin olası tasarım seçeneklerinden yalnızca biridir; platformun zorunlu veya baskın avatar kimliği değildir. Avatar sistemi farklı yaş gruplarına, kültürlere, ilgi alanlarına ve estetik tercihlere hitap eden geniş bir katalog sunmalıdır.
+
+### Sanat tarzları ve karakter aileleri
+- Anime ve manga estetiği
+- Gerçekçi/dijital insan
+- Çizgi film ve stilize 3D
+- Fantastik karakterler: büyücü, savaşçı, elf, bilim kurgu kahramanı vb.
+- Robotik ve mekanik karakterler
+- Hayvan ve antropomorfik karakterler
+- Minimal, soyut veya maskot tarzı avatarlar
+- Kapüşonlu ve maskeli karakterler (yalnızca seçeneklerden biri)
+
+### Seçim sırası
+1. Kullanıcı sanat tarzını seçer.
+2. O tarza uygun karakter tabanını seçer veya oluşturur.
+3. Yüz, saç, vücut, renk ve diğer görsel ayrıntıları düzenler.
+4. Kıyafet, aksesuar, animasyon ve arka plan ekler.
+5. İsterse spor takımı, kulüp veya topluluk teması uygular.
+
+Aynı kişiselleştirme mantığı farklı sanat tarzlarında tutarlı çalışmalıdır. Örneğin taraftar forması, renkler ve aksesuarlar yalnızca kapüşonlu karakterlere değil; anime, gerçekçi insan, robot ve diğer uygun avatar türlerine de uygulanabilmelidir.
+
+Katalog modüler tasarlanmalı; yeni sanat tarzları ve karakter paketleri sisteme mevcut avatar ailelerini bozmadan eklenebilmelidir. Görsel stiller kullanıcı tercihi olmalı, tek bir estetik bütün platforma dayatılmamalıdır.
