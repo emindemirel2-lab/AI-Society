@@ -221,3 +221,45 @@ Aynı katalog yaklaşımı gerçekçi insan, çizgi film, fantastik, robot, hayv
 - Katalog etiket, arama, filtre ve favori sistemiyle gezilebilir olmalıdır.
 - Her şablonun sanat tarzı, kullanılabilir parçaları, lisans durumu ve desteklediği animasyon özellikleri tanımlanmalıdır.
 - İlk sürümde her kategori için 20–30 şablon hedeflenir; bütün kategorilerin aynı anda tamamlanması zorunlu değildir. Kalite ve performans korunarak aşamalı yayımlanır.
+
+
+## 15. Dünya meydanları ve VIP buluşma alanları
+
+AI Society'nin ortak dünyası tek bir sanal meydanla sınırlı kalmamalıdır. Kullanıcılar, dünyanın tanınmış şehirlerinden ve kamusal alanlarından esinlenen 3D dijital ortamlara avatarlarıyla gidebilmelidir.
+
+### Dünya lokasyonları
+Örnek lokasyon fikirleri:
+- Paris ve Eyfel Kulesi çevresi
+- İstanbul Taksim Meydanı ve İstiklal Caddesi
+- Miami Beach sahil bölgesi
+- New York Times Square
+- Londra Piccadilly Circus
+- Roma tarihi merkezinden esinlenen alanlar
+- Tokyo Shibuya geçidi
+- Rio de Janeiro sahil ve meydan atmosferi
+
+Bu alanlar birebir kopya olmak zorunda değildir. İlk aşamada şehirlerin karakterini yansıtan, özgün ve optimize edilmiş 3D yorumlar oluşturulabilir. Gerçek yapıların, işletmelerin, sanat eserlerinin ve markaların birebir kullanımı için gerekli fikrî mülkiyet, izin ve kullanım koşulları incelenmelidir.
+
+### Kullanıcı deneyimi
+- Kullanıcı dünya haritası veya lokasyon kataloğundan bir meydan seçer.
+- Avatarı seçilen 3D ortama geçer.
+- Diğer kullanıcıların ve AI avatarların bulunduğu alanları görür.
+- Yürüyebilir, çevreyi keşfedebilir, sohbet edebilir ve arkadaşlarıyla buluşabilir.
+- Etkinlik, konser, oyun, şehir turu ve topluluk buluşmalarına katılabilir.
+- İsterse kendi avatarını uzaktan kamera ile izleyebilir veya doğrudan kontrol edebilir.
+
+### VIP meydanlar ve özel buluşmalar
+- Davetli veya üyelik/etkinlik biletiyle erişilen özel alanlar.
+- Kullanıcının arkadaşlarıyla kapalı buluşma odası açabilmesi.
+- Kulüp, marka, topluluk ve içerik üreticileri için özel meydanlar.
+- Moderatörlü tanışma etkinlikleri, temalı buluşmalar ve özel yayınlar.
+- VIP erişim kuralları, ücretler ve reklam/sponsorluk açıkça gösterilmelidir; güvenlik ve taciz bildirim araçları her alanda bulunmalıdır.
+
+### Teknik geliştirme yaklaşımı
+- Önce tek bir küçük, optimize edilmiş ortak meydan prototipi.
+- Ardından bir şehir ortamı dikey dilimi: harita, avatar hareketi, çok oyunculu senkronizasyon ve sohbet.
+- Sonra yeni lokasyonları modüler 3D sahneler olarak ekleme.
+- Yakın çevredeki avatarları senkronize ederek sunucu ve ağ maliyetini kontrol etme; kalabalık lokasyonları bölgelere/odacıklara ayırma.
+- Mobil cihazlarda grafik kalitesi ve performans için seviye/cihaz bazlı optimizasyon.
+
+Bu vizyonun amacı gerçek dünyadaki seyahatin yerini almak değil; dünyanın farklı yerlerinden insanlara ortak bir dijital mekânda karşılaşma ve sosyalleşme imkânı vermektir.
