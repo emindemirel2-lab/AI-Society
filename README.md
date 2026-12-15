@@ -9,7 +9,11 @@ AI Society, insanların kendilerini daha rahat ifade etmelerine ve ortak ilgi al
 - Kimlik doğrulama, gizlilik ve güvenlik ürünün temel gereksinimleridir.
 - Kullanıcı verileri ve sırlar kaynak koda eklenmez.
 
-## Ürünün ana omurgası: Kullanıcının dijital temsilcisi
+## Ürünün ana omurgası: HUB tabanlı dijital ekosistem
+
+AI Society; sosyal ağ, AI avatarlar, oyunlar, canlı yayın, topluluklar, dijital mağaza, ödüller ve AI hizmetlerini tek hesap ve ortak HUB altında buluşturmayı hedefler. Ürün vizyonu, entegrasyon yaklaşımı, gelir modeli ve aşamalı yol haritası için [Ürün Vizyonu ve HUB Ekosistemi](docs/PRODUCT_VISION.md) belgesine bakın.
+
+### Kullanıcının dijital temsilcisi
 
 AI Society, yalnızca profil ve eşleşme uygulaması değil; kullanıcının izin verdiği bilgi ve yetkilerle onun dijital temsilcisi olarak sosyal etkileşim kurabilen AI avatarları platformudur.
 
