@@ -199,3 +199,25 @@ Kapüşonlu karakter AI Society'nin olası tasarım seçeneklerinden yalnızca b
 Aynı kişiselleştirme mantığı farklı sanat tarzlarında tutarlı çalışmalıdır. Örneğin taraftar forması, renkler ve aksesuarlar yalnızca kapüşonlu karakterlere değil; anime, gerçekçi insan, robot ve diğer uygun avatar türlerine de uygulanabilmelidir.
 
 Katalog modüler tasarlanmalı; yeni sanat tarzları ve karakter paketleri sisteme mevcut avatar ailelerini bozmadan eklenebilmelidir. Görsel stiller kullanıcı tercihi olmalı, tek bir estetik bütün platforma dayatılmamalıdır.
+
+
+## 14. Her sanat tarzı için geniş başlangıç karakter kataloğu
+
+Kullanıcı bir sanat tarzı seçtiğinde boş ve zor bir editörle karşılaşmamalıdır. Her tarzın içinde başlangıç için en az 20–30 farklı karakter tabanı/şablonu sunulması hedeflenir. Bu sayı, aynı karakterin yalnızca rengini değiştirerek çoğaltılması anlamına gelmez; yüz, silüet, saç, oran, kıyafet dili ve karakter tasarımı bakımından anlamlı çeşitlilik olmalıdır.
+
+Örnek: Anime/Manga kategorisi açıldığında kullanıcı en az 20–30 farklı anime karakter tabanından birini seçebilir. Ardından seçtiği tabanı kendi zevkine göre düzenler:
+- Yüz biçimi, göz tipi ve ifade
+- Saç modeli, saç rengi ve aksesuarlar
+- Vücut oranı ve duruş
+- Kıyafet, ayakkabı ve takılar
+- Renk paleti ve özel efektler
+- İsteğe bağlı ses, mimik ve animasyon seçenekleri
+
+Aynı katalog yaklaşımı gerçekçi insan, çizgi film, fantastik, robot, hayvan, soyut/minimal ve diğer sanat tarzları için de uygulanır. Her kategori zamanla 20–30 başlangıç modeliyle açılır; sonrasında topluluk üreticilerinin ve yetkili tasarımcıların ekleyebileceği yeni paketlerle büyür.
+
+### Tasarım ve katalog kuralları
+- Şablonlar özgün tasarımlar olmalı; telifli anime karakterleri veya markalı karakterler izinsiz kopyalanmamalıdır.
+- Kullanıcıya şablon seçimi ile karakterin son görünümü arasında net bir özelleştirme akışı sunulmalıdır.
+- Katalog etiket, arama, filtre ve favori sistemiyle gezilebilir olmalıdır.
+- Her şablonun sanat tarzı, kullanılabilir parçaları, lisans durumu ve desteklediği animasyon özellikleri tanımlanmalıdır.
+- İlk sürümde her kategori için 20–30 şablon hedeflenir; bütün kategorilerin aynı anda tamamlanması zorunlu değildir. Kalite ve performans korunarak aşamalı yayımlanır.
