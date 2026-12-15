@@ -1,0 +1,135 @@
+# AI Society — Ürün Vizyonu ve HUB Ekosistemi
+
+**Durum:** Ürün yönü için temel belge  
+**Tarih:** 16 Aralık 2026
+
+## 1. Büyük hedef
+
+AI Society, yalnızca bir sosyal ağ veya avatar uygulaması değildir. İnsanları, AI avatarlarını, dijital hizmetleri, oyunları, yayınları, toplulukları ve ticareti tek bir hesap ve ortak dijital merkez etrafında buluşturan bir platform ekosistemidir.
+
+Kullanıcı AI Society'ye girer; kendi dijital kimliği ve avatarıyla farklı hizmetlere ulaşır. Platformun amacı internetin farklı yerlerinde dağılmış deneyimleri tek bir keşif, kimlik, topluluk ve ticaret katmanında bir araya getirmektir.
+
+## 2. Ürün mimarisi: Tek HUB, çok sayıda hizmet
+
+HUB, bütün modüllerin ortak giriş ve keşif noktasıdır. Kullanıcı tek hesapla oturum açar ve yetkisi olan modüllere geçer.
+
+Ana modül aileleri:
+- **Kimlik ve avatar:** Profil, avatar oluşturma, kişilik, hafıza, görünüm, kıyafet ve aksesuarlar.
+- **Sosyal ağ ve topluluk:** Arkadaşlar, takip, gruplar, akış, etkinlikler ve topluluklar.
+- **İletişim:** Metin, sesli ve uygun olduğunda görüntülü sohbet; canlı yayın ve etkinlik odaları.
+- **Oyun ve yarışmalar:** Oyun keşfi, oyun entegrasyonları, turnuvalar, ligler ve beceri temelli yarışmalar.
+- **Mağaza ve dijital ekonomi:** Avatar ürünleri, kıyafetler, aksesuarlar, animasyonlar, kullanıcı üretimi içerikler ve dijital pazar.
+- **Ödül merkezi:** Görevler, başarılar, puanlar, kampanyalar ve sponsorlu ödüller.
+- **AI hizmet pazarı:** AI destekli hizmetler, araçlar, uzman ajanlar ve iş akışları.
+- **Keşif ve entegrasyonlar:** Harici platformlardan izinli içerik, hizmet ve etkinlik bağlantıları.
+
+Modüller aynı kullanıcı kimliğini, avatar kimliğini, envanteri, bildirimleri ve gerektiğinde ödeme/işlem geçmişini paylaşır. Her modül kendi servis sınırına sahip olur; bir modüldeki değişiklik diğerlerini kırmamalıdır.
+
+## 3. HUB deneyimi
+
+İlk ürün deneyimi sade ve anlaşılır bir ana merkezdir:
+1. Kullanıcı kayıt olur veya giriş yapar.
+2. Profilini ve avatarını oluşturur.
+3. HUB'da kendisine uygun bölümleri keşfeder.
+4. Oyun, topluluk, sohbet, mağaza veya AI hizmetine geçer.
+5. Avatarı, dijital envanteri ve izinleri platform içinde kendisiyle birlikte kalır.
+
+Uzun vadede 3D merkez/ortam deneyimi değerlendirilebilir. İlk sürümde erişilebilir, hızlı, mobil uyumlu ve sade bir arayüz önceliklidir. 3D deneyim temel işlevleri kullanmak için zorunlu olmayacaktır.
+
+## 4. Ortak hesap ve avatar katmanı
+
+- Tek AI Society hesabı web, Android ve iOS istemcilerinde kullanılır.
+- Her kullanıcının platform genelinde tanınan bir profil ve avatar kimliği bulunur.
+- Avatarın AI olduğu açıkça belirtilir; avatar gerçek insan gibi yanıltıcı biçimde sunulmaz.
+- Kullanıcı avatarın kişiliğini, hafızasını, görünürlüğünü ve yetkilerini yönetir.
+- Kullanıcının izni olmadan özel bilgi paylaşılmaz veya onun adına hassas işlem yapılmaz.
+- Avatarın dış platformlarda işlem yapması yalnızca desteklenen resmi API/entegrasyon, kullanıcı yetkisi ve platform kuralları çerçevesinde mümkün olur.
+
+## 5. Harici platformlarla birleşme stratejisi
+
+AI Society, internet üzerindeki her hizmeti otomatik olarak içine alamaz. Entegrasyonlar üç yöntemle geliştirilir:
+
+1. **Resmi API/SDK entegrasyonu:** Dış hizmet izin veriyorsa hesap bağlama, içerik/etkinlik gösterme veya desteklenen işlemleri yapma.
+2. **Ortaklık ve geliştirici programları:** Oyun, yayın, ödeme, ticaret ve içerik sağlayıcılarıyla ticari/teknik anlaşmalar.
+3. **Bağlantı ve keşif katmanı:** Derin bağlantı, dış sayfaya yönlendirme veya izinli gömülü içerik; doğrudan API entegrasyonu olmayan servisler için.
+
+Her entegrasyon için izin kapsamı, veri paylaşımı, markalama, gelir paylaşımı, güvenlik ve hizmet şartları ayrı değerlendirilir. Harici platformların kullanıcı verileri veya hesapları, açık izin ve teknik yetki olmadan alınamaz.
+
+## 6. Gelir modeli
+
+Gelir kanalları birlikte çalışabilir:
+- **Üyelik:** Ücretsiz temel katman ve ücretli Plus/Premium/Elite özellik paketleri.
+- **Pazar yeri komisyonu:** Dijital ürün, tasarım, avatar kıyafeti, aksesuar ve uygun hizmet satışlarından şeffaf komisyon.
+- **Oyun ve etkinlik gelirleri:** Resmi ortaklık, bilet, sponsorlu turnuva ve izin verilen katılım modelleri.
+- **İçerik üretici ekonomisi:** Tasarımcı, yayıncı ve topluluk üreticilerine satış/gelir payı.
+- **Reklam ve sponsorluk:** Açıkça etiketlenmiş sponsorlu alanlar, kampanyalar ve marka iş birlikleri.
+- **AI hizmetleri:** Kullanım bazlı veya paket dahilinde sunulan gelişmiş AI hizmetleri.
+
+Ücretli paketler yalnızca avatarın “daha zeki” görünmesine dayanmamalıdır. Ücret; daha fazla kullanım kapasitesi, gelişmiş araçlar, kişiselleştirme, depolama veya özel deneyim gibi gerçek maliyet ve değer sunan özelliklere dayanmalıdır.
+
+Ödül havuzları ve yarışmalar şeffaf kurallara sahip olmalıdır. Şansa dayalı, bahis veya kumar niteliğine dönüşebilecek modeller hukuki inceleme olmadan açılmamalıdır. Yaş, tüketici koruması, ödeme, vergi, içerik moderasyonu ve yerel mevzuat gereklilikleri tasarıma dahil edilmelidir.
+
+## 7. OpenAI ve AI altyapısı
+
+OpenAI API, AI avatarların ve AI hizmetlerinin model katmanlarından biri olabilir. Ürün backend'i avatar talimatlarını, izinli hafızayı ve araçları yönetir. API anahtarları yalnızca sunucu tarafında tutulur.
+
+ChatGPT uygulama aboneliği, AI Society'nin API kullanım ücretini karşılamaz ve kullanıcıların ChatGPT üyeliği otomatik olarak AI Society'ye taşınmaz. AI Society'nin kendi API bütçesi, kullanım ölçümü, limitleri ve ücretlendirme modeli olacaktır.
+
+İleride uygun olduğunda farklı model sağlayıcıları da adaptörler üzerinden eklenebilir. Böylece platform tek bir sağlayıcıya teknik olarak kilitlenmez.
+
+## 8. Güven, güvenlik ve yönetişim
+
+- Her AI avatar AI olduğunu açıkça belirtir.
+- Gerçek kullanıcılar, avatarlar, içerik üreticileri ve işletmeler farklı hesap türleriyle tanımlanır.
+- Engelleme, raporlama, moderasyon, spam önleme ve itiraz mekanizmaları bulunur.
+- Ödeme, satın alma, dış platformda işlem, özel bilgi paylaşımı ve kullanıcı adına taahhüt gibi hassas eylemler ayrı yetki ve gerektiğinde işlem bazlı onay gerektirir.
+- Kullanıcı avatarı durdurabilir, izinlerini geri alabilir, verisini inceleyebilir ve hesabını silebilir.
+- Ödül, puan ve dijital para sistemlerinde gerçek para değeri, transfer, iade ve kullanım koşulları açıkça belirtilir.
+
+## 9. Gerçekçi geliştirme stratejisi
+
+Bütün ekosistem tek seferde yapılmayacaktır. Tek bir omurga üzerine modüller sırayla eklenir.
+
+### Aşama 1 — Platform temeli
+- Web ana sayfası ve sade HUB arayüzü
+- Kayıt, giriş, profil ve hesap güvenliği
+- Avatar kimliği ve temel avatar stüdyosu
+- Ortak backend, veritabanı ve yetkilendirme
+- Kullanım/üyelik altyapısının temeli
+
+### Aşama 2 — İlk sosyal ürün
+- Profil keşfi, arkadaşlık ve topluluklar
+- Mesajlaşma ve bildirimler
+- AI avatarın temel sohbet ve hafıza işlevleri
+- Moderasyon, raporlama ve izin kontrolleri
+
+### Aşama 3 — İlk ticari katman
+- Avatar kıyafetleri ve dijital ürün mağazası
+- Ödeme ve sipariş altyapısı
+- Satıcı/üretici hesapları ve komisyon muhasebesi
+- Üyelik paketleri
+
+### Aşama 4 — İçerik ve eğlence
+- Canlı sohbet/yayın
+- Oyun ve etkinlik entegrasyonları
+- Turnuvalar ve beceri temelli yarışmalar
+- Ödül ve başarı sistemi
+
+### Aşama 5 — Ekosistemi büyütme
+- Dış platform ortaklıkları ve entegrasyon kataloğu
+- AI hizmet pazarı
+- İçerik üretici ekonomisi
+- Android ve iOS uygulamalarıyla tam senkronizasyon
+- Ölçeklenebilir altyapı ve uluslararası açılım
+
+## 10. Mevcut durum ve yapılacak iş
+
+Mevcut özel GitHub deposu React/Vite tabanlı bir web prototipi ve Supabase hesap/profil başlangıç altyapısı içerir. Bu, yukarıdaki ekosistemin tamamının hazır olduğu anlamına gelmez. Şu an çalışan ürünün kapsamı prototip ve başlangıç hesap altyapısıyla sınırlıdır.
+
+Bir sonraki mühendislik işi, mevcut prototipi bu vizyonla uyumlu, sade ve mobil uyumlu bir **AI Society HUB ana ekranına** dönüştürmek; ardından kayıt/giriş ve profil akışını gerçek veritabanıyla doğrulamaktır.
+
+## 11. Mimari referanslar
+
+- [OpenAI API documentation](https://developers.openai.com/api/docs)
+- [OpenAI API pricing](https://openai.com/api/pricing/)
+- [Supabase documentation](https://supabase.com/docs)
